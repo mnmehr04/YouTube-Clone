@@ -1,0 +1,336 @@
+ <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="grid.css">
+		<link rel="stylesheet" type="text/css" href="header.css">
+
+</head>
+<body style="margin-top: 5px; padding-top: 26px; padding-left: 54px; margin-right: 0px;">
+
+	<div style="display: flex; height: 50px; justify-content: space-between; position: fixed; background-color: white;
+	right: 8px; left: 8px; top: 5px; border-style: solid; border-bottom: 1px; border-left: none; border-right: none; border-top: none;
+	border-color: lightgrey; z-index: 100;">
+		<div style=" align-content: center; flex-shrink: 0;
+		margin-left: 16px; margin-right: 30px;"> 
+
+			<img style="width: 24px; margin-right: 20px;" src="icons/hamburger-menu.svg">
+			<img style="width: 90px; margin-right: 20px; margin-bottom: 2px;" src="icons/youtube-logo.svg">
+
+		</div>
+
+		<div style="width : 10px"></div>
+		<div style=" display: flex; flex : 1; align-content: center;  justify-items: center; margin-top: 3px;" > 
+		<input class="search" type="search" placeholder="Search"><button class="search-button" 
+		><img class="search-button-img" src="icons/search.svg"></button>
+		<button class="voice-search"> <img class="voice-search-img" src="icons/voice-search-icon.svg"></button>
+
+		</div>
+
+		<div style="display: flex; width: 200px; align-content: center; justify-content: space-between; margin-right: 4px; flex-shrink: 0; margin-left: 23px;">
+			
+			<button style="width : 36px; border-style : solid; background-color: white; border-width: 0px; margin-bottom: 1px;"><img src="icons/upload.svg"></button> 
+			<button style="width : 36px; border-style : solid; background-color: white; border-width: 0px; margin-right: 10px; margin-bottom: 1px;"><img src="icons/youtube-apps.svg"></button>
+			<button style="width : 36px; border-style : solid; background-color: white; border-width: 0px; margin-left: -10px; margin-bottom: 1px;"><img src="icons/notifications.svg"></button>
+			<button style="width : 40px; border-style : solid; background-color: white; border-width: 0px; margin-right: 10px; margin-bottom: 1px;"><img src="icons/my-channel.jpeg" style="width: 32px; "></button>
+			<div style="position: absolute; right: 67px; font-family: Roboto; font-size: 10px; top: 8px;
+			background-color: rgb(204, 0, 0); padding-left: 5px; padding-right: 5px; padding-top: 1.5px;padding-bottom: 1.5px; color: white; border-style: solid; border-width: 2px; border-color: white; border-radius: 10px; ">3</div>
+		</div>
+	</div>
+
+
+	<div style=" position: fixed; left: 0px; bottom: 0px; top: 50px; background-color: white; width: 72px;">
+		
+		<div class="sidebar-icon" style="display: flex; flex-direction: column; align-items: center; margin-top: 30px;" >
+			<div><img style="width: 24px; margin-top: -3.5px; margin-bottom: 2px;" src="icons/home.svg"></div>
+			<div style="font-family: Roboto; font-size: 10px;">Home</div>
+		</div>
+
+		<div style="display: flex; flex-direction: column; align-items: center; margin-top: 36px;" >
+
+			<div><img style="width: 24px; margin-top: -3.5px; margin-bottom: 2px;" src="icons/explore.svg"></div>
+			<div style="font-family: Roboto; font-size: 10px;">Explore</div>
+		</div>
+
+		<div style="display: flex; flex-direction: column; align-items: center; margin-top: 36px;" >
+			<div><img style="width: 24px; margin-top: -3.5px; margin-bottom: 2px;" src="icons/subscriptions.svg"></div>
+			<div style="font-family: Roboto; font-size: 10px;">Subscriptions</div>
+		</div>
+
+		<div style="display: flex; flex-direction: column; align-items: center; margin-top: 36px;" >
+			<div><img style="width: 24px; margin-top: -3.5px; margin-bottom: 2px;" src="icons/originals.svg"></div>
+			<div style="font-family: Roboto; font-size: 10px;">Originals</div>
+		</div>
+
+		<div style="display: flex; flex-direction: column; align-items: center; margin-top: 36px;" >
+			<div><img style="width: 24px; margin-top: -3.5px; margin-bottom: 2px;" src="icons/youtube-music.svg"></div>
+			<div style="font-family: Roboto; font-size: 10px;">YouTube Music</div>
+		</div>
+
+		<div style="display: flex; flex-direction: column; align-items: center; margin-top: 36px;" >
+			<div><img style="width: 24px; margin-top: -3.5px; margin-bottom: 2px;" src="icons/library.svg"></div>
+			<div style="font-family: Roboto; font-size: 10px;">Library</div>
+		</div>
+
+		
+
+	</div>
+
+	<div class="video-grid">
+
+    <div class="main1">
+	<div class="div1">
+		<a href="https://youtu.be/n2RNcPRtAiY?si=kF-Tog8395YfawFY"><img class="img1" src="thumbnail-1.webp"></a>
+		<div style=" position: absolute; right: 4px; bottom: 11px; font-family: Roboto; font-size: 12px; background-color: black; color: white; padding: 4px; font-weight: 500; border-style: solid; border: none; border-radius: 2px;">14:20</div>
+	</div>
+	<div class="div2">
+		<div class="channel-photo">
+			<img class="marq" src="channel-1.jpeg">
+		</div>
+		<div class="video-info">
+			<a style=" text-decoration: none; color: black;" href="https://youtu.be/n2RNcPRtAiY?si=kF-Tog8395YfawFY"><p class="title">Talking Tech and AI with Google CEO Sundar Pichai!</p></a>
+			<p class="channel-name">Marques Brownlee</p>
+			<p class="views">3.4M views · 6 months ago</p>
+		</div>
+	</div>
+	</div>
+
+   <div class="main2">
+	<div class="div1">
+		<img class="img1" src="thumbnail-2.webp">
+		<div style=" position: absolute; right: 4px; bottom: 11px; font-family: Roboto; font-size: 12px; background-color: black; color: white; padding: 4px; font-weight: 500; border-style: solid; border: none; border-radius: 2px;">14:20</div>
+	</div>
+	<div class="div2">
+		<div class="channel-photo">
+			<img class="marq" src="channel-2.jpeg">
+		</div>
+		<div class="video-info">
+			<a style=" text-decoration: none; color: black;" href="https://youtu.be/mP0RAo9SKZk?si=D93OpBJHyXTwg4RQ"><p class="title"> Try Not To Laugh Challenge #9 </p></a>
+			<p class="channel-name">Markiplier</p>
+			<p class="views">19M views · 4 years ago</p>
+		</div>
+	</div>
+	</div>
+
+	   <div class="main1">
+	<div class="div1">
+		<a href="https://www.youtube.com/watch?v=FgjPQQeTh1w">
+                <img class="img1" src="thumbnail-3.webp">
+              </a>
+		<div style=" position: absolute; right: 4px; bottom: 11px; font-family: Roboto; font-size: 12px; background-color: black; color: white; padding: 4px; font-weight: 500; border-style: solid; border: none; border-radius: 2px;">9:13</div>
+	</div>
+	<div class="div2">
+		<div class="channel-photo">
+			<img class="marq" src="channel-3.jpeg">
+		</div>
+		<div class="video-info">
+			<a style=" text-decoration: none; color: black;" href="https://www.youtube.com/watch?v=FgjPQQeTh1w"><p class="title">Crazy Tik Toks Taken Moments Before DISASTER</p></a>
+			<p class="channel-name">SSSniperWolf</p>
+			<p class="views">12M views · 1 year ago</p>
+		</div>
+	</div>
+	</div>
+
+   <div class="main2">
+	<div class="div1">
+		<a style=" text-decoration: none; color: black;" href="https://www.youtube.com/watch?v=094y1Z2wpJg">
+                <img class="img1" src="thumbnail-4.webp">
+              </a>
+		<div style=" position: absolute; right: 4px; bottom: 11px; font-family: Roboto; font-size: 12px; background-color: black; color: white; padding: 4px; font-weight: 500; border-style: solid; border: none; border-radius: 2px;">14:20</div>
+	</div>
+	<div class="div2">
+		<div class="channel-photo">
+			<img class="marq" src="channel-4.jpeg">
+		</div>
+		<div class="video-info">
+			<a style=" text-decoration: none; color: black;" href="https://www.youtube.com/watch?v=094y1Z2wpJg"><p class="title"> 
+                    The Simplest Math Problem No One Can Solve - Collatz Conjecture
+                   </p></a>
+			<p class="channel-name">Veritasium</p>
+			<p class="views">18M views · 4 months ago</p>
+		</div>
+	</div>
+	</div>
+
+	   <div class="main1">
+	<div class="div1">
+		<a style=" text-decoration: none; color: black;" href="https://www.youtube.com/watch?v=86CQq3pKSUw">
+                <img class="img1" src="thumbnail-5.webp">
+              </a>
+		<div style=" position: absolute; right: 4px; bottom: 11px; font-family: Roboto; font-size: 12px; background-color: black; color: white; padding: 4px; font-weight: 500; border-style: solid; border: none; border-radius: 2px;">14:20</div>
+	</div>
+	<div class="div2">
+		<div class="channel-photo">
+			<img class="marq" src="channel-5.jpeg">
+		</div>
+		<div class="video-info">
+			<a style=" text-decoration: none; color: black;" href="https://www.youtube.com/watch?v=86CQq3pKSUw"><p class="title">
+                    Kadane's Algorithm to Maximum Sum Subarray Problem
+                  </p></a>
+			<p class="channel-name">CS Dojo</p>
+			<p class="views">519K views · 5 years ago</p>
+		</div>
+	</div>
+	</div>
+
+   <div class="main2">
+	<div class="div1">
+		<a href="https://www.youtube.com/watch?v=yXWw0_UfSFg">
+                <img class="img1" src="thumbnail-6.webp">
+              </a>
+		<div style=" position: absolute; right: 4px; bottom: 11px; font-family: Roboto; font-size: 12px; background-color: black; color: white; padding: 4px; font-weight: 500; border-style: solid; border: none; border-radius: 2px;">14:20</div>
+	</div>
+	<div class="div2">
+		<div class="channel-photo">
+			<img class="marq" src="channel-6.jpeg">
+		</div>
+		<div class="video-info">
+			<p class="title"><a style=" text-decoration: none; color: black;" href="https://www.youtube.com/watch?v=yXWw0_UfSFg"> 
+Anything You Can Fit In The Circle I’ll Pay For
+
+ </p></a>
+			<p class="channel-name">MrBeast
+
+</p>
+			<p class="views">141M views · 1 year ago</p>
+		</div>
+	</div>
+	</div>
+
+	   <div class="main1">
+	<div class="div1">
+		<a href="https://www.youtube.com/watch?v=fNVa1qMbF9Y">
+                <img class="img1" src="thumbnail-7.webp">
+              </a>
+		<div style=" position: absolute; right: 4px; bottom: 11px; font-family: Roboto; font-size: 12px; background-color: black; color: white; padding: 4px; font-weight: 500; border-style: solid; border: none; border-radius: 2px;">14:20</div>
+	</div>
+	<div class="div2">
+		<div class="channel-photo">
+			<img class="marq" src="channel-7.jpeg">
+		</div>
+		<div class="video-info">
+			<a style=" text-decoration: none; color: black;" href="https://www.youtube.com/watch?v=fNVa1qMbF9Y"><p class="title">
+Why Planes Don't Fly Over Tibet</p></a>
+			<p class="channel-name">RealLifeLore
+
+</p>
+			<p class="views">6.6M views · 1 year ago</p>
+		</div>
+	</div>
+	</div>
+
+   <div class="main2">
+	<div class="div1">
+		<a href="https://www.youtube.com/watch?v=lFm4EM1juls">
+                <img class="img1" src="thumbnail-8.webp">
+              </a>
+		<div style=" position: absolute; right: 4px; bottom: 11px; font-family: Roboto; font-size: 12px; background-color: black; color: white; padding: 4px; font-weight: 500; border-style: solid; border: none; border-radius: 2px;">14:20</div>
+	</div>
+	<div class="div2">
+		<div class="channel-photo">
+			<img class="marq" src="channel-8.jpeg">
+		</div>
+		<div class="video-info">
+			<a href="https://www.youtube.com/watch?v=R2vXbFp5C9o" style="text-decoration: none; color: black;">
+    <p class="title">Try Not To Laugh Challenge #9</p>
+  </a>
+			<p class="channel-name">Markiplier</p>
+			<p class="views">19M views · 4 years ago</p>
+		</div>
+	</div>
+	</div>
+
+	   <div class="main1">
+	<div class="div1">
+		<a href="https://www.youtube.com/watch?v=ixmxOlcrlUc">
+                <img class="img1" src="thumbnail-9.webp">
+              </a>
+		<div style=" position: absolute; right: 4px; bottom: 11px; font-family: Roboto; font-size: 12px; background-color: black; color: white; padding: 4px; font-weight: 500; border-style: solid; border: none; border-radius: 2px;">14:20</div>
+	</div>
+	<div class="div2">
+		<div class="channel-photo">
+			<img class="marq" src="channel-9.jpeg">
+		</div>
+		<div class="video-info">
+			<a href="https://www.youtube.com/watch?v=R2vXbFp5C9o" style="text-decoration: none; color: black;">
+    <p class="title">Try Not To Laugh Challenge #9</p>
+  </a>
+			<p class="channel-name">Marques Brownlee</p>
+			<p class="views">3.4M views · 6 months ago</p>
+		</div>
+	</div>
+	</div>
+
+   <div class="main2">
+	<div class="div1">
+		<a href="https://www.youtube.com/watch?v=R2vXbFp5C9o">
+                <img class="img1" src="thumbnail-10.webp">
+              </a>
+		<div style=" position: absolute; right: 4px; bottom: 11px; font-family: Roboto; font-size: 12px; background-color: black; color: white; padding: 4px; font-weight: 500; border-style: solid; border: none; border-radius: 2px;">14:20</div>
+	</div>
+	<div class="div2">
+		<div class="channel-photo">
+			<img class="marq" src="channel-10.jpeg">
+		</div>
+		<div class="video-info">
+			<a href="https://www.youtube.com/watch?v=R2vXbFp5C9o" style="text-decoration: none; color: black;">
+    <p class="title">Try Not To Laugh Challenge #9</p>
+  </a>
+			<p class="channel-name">Markiplier</p>
+			<p class="views">19M views · 4 years ago</p>
+		</div>
+	</div>
+	</div>
+
+	   <div class="main1">
+	<div class="div1">
+		<a href="https://www.youtube.com/watch?v=0nZuYyXET3s">
+                <img class="img1" src="thumbnail-11.webp">
+              </a>
+		<div style=" position: absolute; right: 4px; bottom: 11px; font-family: Roboto; font-size: 12px; background-color: black; color: white; padding: 4px; font-weight: 500; border-style: solid; border: none; border-radius: 2px;">14:20</div>
+	</div>
+	<div class="div2">
+		<div class="channel-photo">
+			<img class="marq" src="channel-11.jpeg">
+		</div>
+		<div class="video-info">
+			<a href="https://www.youtube.com/watch?v=0nZuYyXET3s" style="text-decoration: none; color: black;">
+    <p class="title">Talking Tech and AI with Google CEO Sundar Pichai!</p>
+  </a>
+			<p class="channel-name">Marques Brownlee</p>
+			<p class="views">3.4M views · 6 months ago</p>
+		</div>
+	</div>
+	</div>
+
+   <div class="main2">
+	<div class="div1">
+		<img class="img1" src="thumbnail-2.webp">
+		<div style=" position: absolute; right: 4px; bottom: 11px; font-family: Roboto; font-size: 12px; background-color: black; color: white; padding: 4px; font-weight: 500; border-style: solid; border: none; border-radius: 2px;">14:20</div>
+	</div>
+	<div class="div2">
+		<div class="channel-photo">
+			<img class="marq" src="channel-12.jpeg">
+		</div>
+		<div class="video-info">
+			<a href="https://www.youtube.com/watch?v=0nZuYyXET3s" style="text-decoration: none; color: black;">
+  <p class="title">
+    Talking Tech and AI with Google CEO Sundar Pichai!
+  </p>
+</a>
+
+			<p class="channel-name">Markiplier</p>
+			<p class="views">19M views · 4 years ago</p>
+		</div>
+	</div>
+	</div>
+
+	</div>
+
+</body>
+</html>
